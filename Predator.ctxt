@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Predator
+comment0.text=\n\ Represents\ a\ generic\ predator\ in\ the\ simulation.\n\ Predators\ hunt\ prey,\ breed,\ age,\ and\ may\ die\ due\ to\ starvation,\ old\ age,\ or\ disease.\n\ This\ class\ extends\ the\ Animal\ class\ and\ implements\ the\ basic\ behavior\ for\ all\ predator\ species.\n
+comment1.params=location\ field
+comment1.target=Predator(Location,\ Field)
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Predator\n\ Initializes\ the\ predator's\ location,\ field,\ and\ starting\ food\ level.\n\n\ @param\ location\ The\ predator's\ initial\ location\ in\ the\ simulation\ field.\n\ @param\ field\ The\ field\ where\ the\ predator\ exists.\n
+comment2.params=currentField\ nextFieldState\ isDaytime\ weather
+comment2.target=void\ act(Field,\ Field,\ boolean,\ Weather)
+comment2.text=\n\ This\ is\ what\ the\ Predator\ does\ most\ of\ the\ time\:\ it\ hunts\ for\n\ Prey.\ In\ the\ process,\ it\ might\ breed,\ die\ of\ hunger,\n\ or\ die\ of\ old\ age.\n\ The\ predator\ ages,\ handles\ disease,\ hunts\ for\ food,\ breeds,\ and\ moves.\n\ @param\ currentField\ The\ field\ currently\ occupied.\n\ @param\ nextFieldState\ The\ updated\ field.\n\ @param\ isDaytime\ Whether\ it\ is\ currently\ daytime\ (affects\ behavior\ for\ nocturnal\ animals).\n\ @param\ weather\ The\ current\ weather\ conditions\ (affects\ hunting\ success).\n
+comment3.params=
+comment3.target=void\ sleep()
+comment3.text=\n\ This\ method\ is\ executed\ when\ the\ animal\ is\ sleeping\ (day\ time\ for\ nocturnal\ animals\n\ and\ day\ time\ for\ diurnal\ animals).\n\ foodLevel\ is\ incremented\ as\ animals\ do\ not\ gain\ hunger\ while\ they\ are\ asleep\n\ effectively\ counteracting\ the\ incrementHunger()\ method\ call\ in\ the\ act\ method.\n
+comment4.params=
+comment4.target=void\ incrementHunger()
+comment5.params=field\ weather
+comment5.target=Location\ findFood(Field,\ Weather)
+comment5.text=\n\ Look\ for\ Prey\ adjacent\ to\ the\ current\ location.\n\ Only\ the\ first\ live\ Prey\ is\ eaten.\n\ @param\ field\ The\ field\ currently\ occupied.\n\ @return\ Where\ food\ was\ found,\ or\ null\ if\ it\ wasn't.\n
+comment6.params=field\ weather
+comment6.target=Location\ eatIfPossible(Field,\ Weather)
+comment6.text=\n\ Look\ for\ Prey\ at\ the\ current\ location\ when\ the\ Predator\ is\ resting.\n\ If\ Prey\ is\ found\ at\ the\ current\ location,\ it\ is\ eaten.\n\ @param\ field\ The\ field\ currently\ occupied.\n\ @return\ Where\ food\ was\ found,\ or\ null\ if\ it\ wasn't.\n
+comment7.params=prey
+comment7.target=int\ getPreyFoodValue(Prey)
+comment7.text=\n\ Each\ predator\ defines\ which\ prey\ it\ eats\ and\ how\ much\ food\ it\ gains.\n\ @param\ prey\ The\ prey\ animal\ found.\n\ @return\ The\ food\ value\ of\ the\ prey\ (or\ 0\ if\ this\ predator\ cannot\ eat\ it).\n
+comment8.params=
+comment8.target=int\ getFoodValue()
+comment8.text=\n\ Defines\ the\ food\ value\ a\ predators\ starts\ with\n\ @return\ The\ initial\ food\ value\ of\ the\ predator\n
+numComments=9

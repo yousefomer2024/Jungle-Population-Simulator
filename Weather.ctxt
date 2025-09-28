@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Weather
+comment1.params=
+comment1.target=Weather()
+comment1.text=\n\ Constructor\ for\ objects\ of\ class\ Weather\n
+comment2.params=
+comment2.target=void\ changeWeather()
+comment3.params=
+comment3.target=Weather.Condition\ getCurrentCondition()
+comment4.params=
+comment4.target=boolean\ isRainy()
+comment5.params=
+comment5.target=boolean\ isFoggy()
+comment6.params=
+comment6.target=boolean\ isSunny()
+numComments=7

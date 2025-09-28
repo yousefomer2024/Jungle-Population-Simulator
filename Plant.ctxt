@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=Plant
+comment0.text=\n\ Plants\ grow\ at\ a\ constant\ rate\ and\ cannot\ move.\ Plants\n\ can\ be\ consumed\ by\ herbivores.\n\ \n\ \n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=location\ field
+comment1.target=Plant(Location,\ Field)
+comment2.params=
+comment2.target=Location\ getLocation()
+comment2.text=\n\ Return\ the\ plant's\ location.\n\ @return\ The\ plant's\ location.\n
+comment3.params=
+comment3.target=boolean\ isAlive()
+comment3.text=\n\ Check\ whether\ the\ plant\ is\ alive\ or\ not.\n\ @return\ true\ if\ the\ plant\ is\ still\ alive.\n
+comment4.params=
+comment4.target=int\ getGrowthStage()
+comment4.text=\n\ Return\ the\ plant's\ growth\ stage.\n\ @return\ The\ plant's\ current\ growth\ stage.\n
+comment5.params=
+comment5.target=int\ consume()
+comment5.text=\n\ Simules\ plant\ consumption\ by\ herbivores.\n\ A\ random\ amount\ of\ the\ plant\ is\ eaten\ between\ 1\ and\ its\ current\ growth\ stage\ (inclusive)\n\ @return\ The\ amount\ of\ the\ plant\ that\ was\ eaten\n
+comment6.params=eaten
+comment6.target=void\ decrementEaten(int)
+comment6.text=\n\ Reduce\ the\ plants\ growth\ stage\ by\ amount\ eaten\n\ If\ the\ growth\ stage\ of\ the\ plant\ reaches\ 0,\ it\ is\ set\ to\ dead\n\ @param\ \n
+comment7.params=weather\ isDaytime
+comment7.target=void\ grow(Weather,\ boolean)
+comment7.text=\n\ Causes\ the\ plant\ to\ grow\n\ If\ the\ weather\ is\ rainy\ the\ plant\ grows\ by\ 5\ units\n\ If\ the\ weather\ is\ sunny\ the\ plant\ grows\ by\ 3\ units\n\ For\ any\ other\ weather\ condition\ the\ plant\ growth\ \n
+comment8.params=
+comment8.target=void\ setDead()
+comment8.text=\n\ Indicate\ that\ the\ plant\ is\ no\ longer\ alive.\n
+numComments=9
